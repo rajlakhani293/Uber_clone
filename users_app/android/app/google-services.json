@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "307145352002",
+    "firebase_url": "https://tuktuk-865d9-default-rtdb.firebaseio.com",
+    "project_id": "tuktuk-865d9",
+    "storage_bucket": "tuktuk-865d9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307145352002:android:9df89c2a358b41162d1edb",
+        "android_client_info": {
+          "package_name": "com.example.user_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyYHeT0YbIMyXSKSD_m47Z4Q_W8bdBaA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
